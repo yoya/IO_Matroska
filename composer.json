@@ -1,0 +1,21 @@
+{
+    "name": "yoya/io_matroska",
+    "type": "library",
+    "description": "Matroska (mkv, webm) parser, dumper and builder",
+    "keywords": ["matroska", "webm", "mkv", "ebml"],
+    "homepage": "https://github.com/yoya/IO_Matroska",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "yoya",
+            "email": "yoya@awm.jp"
+        }
+    ],
+    "require": {
+        "php": ">=7.1",
+        "yoya/io_bit": "^4.0"
+    },
+    "autoload": {
+        "psr-0": { "IO_Matroska": "." }
+    }
+}
